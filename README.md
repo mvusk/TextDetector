@@ -4,7 +4,7 @@
 
 ## Download
 
-Grab the latest **`TextDetector.apk`** from the [Releases](https://github.com/mvusk/TextDetector/releases/latest) page and open it on your Android device to install.
+Download [**TextDetector.apk**](https://github.com/mvusk/TextDetector/raw/main/TextDetector.apk) directly (`v1.3.0`, ~60 MB) and open it on your Android device to install.
 
 ## Features
 
